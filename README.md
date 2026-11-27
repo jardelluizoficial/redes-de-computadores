@@ -1,10 +1,14 @@
-# Laboratórios Cisco Networking Academy
+# Redes de Computadores
 
-Práticas de redes realizadas durante meus estudos na **Cisco Networking Academy**, usando o **Cisco Packet Tracer**. Registro as configurações, as dificuldades encontradas e as evidências dos testes.
+Aqui reúno as práticas da Cisco Networking Academy e da graduação em Computação em Nuvem. Uso o Cisco Packet Tracer para montar topologias, testar conexões e documentar os resultados.
 
-[Perfil](https://github.com/jardelluizoficial) · [Suporte](https://github.com/jardelluizoficial/laboratorios-praticos-de-suporte) · **Cisco** · [Faculdade](https://github.com/jardelluizoficial/trabalhos-praticos-faculdade)
+[Perfil](https://github.com/jardelluizoficial/jardelluizoficial) · [Sistemas Operacionais](https://github.com/jardelluizoficial/sistemas-operacionais) · [Programação](https://github.com/jardelluizoficial/programacao)
 
-## Explore as práticas
+## Trabalhos da faculdade
+
+[Ver as quatro práticas da graduação](faculdade/README.md), da primeira LAN ao roteamento IPv4 e IPv6 e à análise de desempenho com ICMP e HTTP.
+
+## Cisco Networking Academy
 
 | Laboratório | O que foi praticado | Resultado documentado |
 | --- | --- | --- |
@@ -36,10 +40,10 @@ Baixe o arquivo e abra-o no Cisco Packet Tracer. As capturas e as explicações 
 
 As práticas ajudam a conferir IP e gateway, verificar a conexão por cabo ou Wi-Fi, repetir testes e diferenciar um problema de conectividade de um problema de acesso a um serviço.
 
-Para aplicar o diagnóstico em Windows, veja a [prática de falha de DNS](https://github.com/jardelluizoficial/laboratorios-praticos-de-suporte/tree/main/diagnostico-dns), com comparação entre ping, consulta ao DNS configurado e consulta direta ao servidor correto.
+Para aplicar o diagnóstico em Windows, veja a [prática de falha de DNS](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/diagnostico-dns), com comparação entre ping, consulta ao DNS configurado e consulta direta ao servidor correto.
 
-Para explorar outros cenários, veja os [laboratórios de Windows e Active Directory](https://github.com/jardelluizoficial/laboratorios-praticos-de-suporte) e os [trabalhos de redes da faculdade](https://github.com/jardelluizoficial/trabalhos-praticos-faculdade).
+Para explorar outros cenários, veja os [laboratórios de Windows e Active Directory](https://github.com/jardelluizoficial/sistemas-operacionais) e os [trabalhos de redes da faculdade](faculdade/README.md).
 
 ---
 
-Documentação de estudo por **Jardel Luiz**. Cenários e atividades educacionais: **Cisco Networking Academy**.
+Documentação de estudo por **Jardel Luiz**. Atividades Cisco realizadas na **Cisco Networking Academy**.
